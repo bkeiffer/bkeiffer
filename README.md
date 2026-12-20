@@ -53,6 +53,11 @@ Converts digital PDF bank statements into QuickBooks Web Connect (.qbo), QuickBo
 - **Live demo:** https://maplineops-statement-converter.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript with locally bundled Mozilla PDF.js on Cloudflare Pages.
 
+### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
+Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
+- **Live demo:** https://maplineops-gridfinity.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript with a pure-JS Canvas 3D renderer and binary STL encoder on Cloudflare Pages. No backend.
+
 ---
 
 - **X:** [@ChiefKeiffe](https://x.com/ChiefKeiffe)
