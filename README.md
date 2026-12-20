@@ -38,6 +38,21 @@ Google review replies and Google Business Profile cleanup site for Phoenix-area 
 Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledger and Yahoo Finance data (no broker, no real orders).
 - **Tech:** Python + GitHub Actions.
 
+### [GBP Suspension Triage Tool](https://github.com/bkeiffer/gbp-suspension-triage)
+Free, browser-based pre-appeal diagnostic for businesses with a suspended Google Business Profile: a 4-step check of business model, common risk triggers, and evidence readiness that produces a printable pre-appeal action plan.
+- **Live demo:** https://maplineops-gbp-triage.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend, no Google login.
+
+### [Progress Billing & Retainage Calculator](https://github.com/bkeiffer/progress-billing-calculator)
+Browser-local AIA-style progress billing and retainage calculator for subcontractors and general contractors, with a Schedule of Values, change order log, automated cross-checks, CSV/JSON export, and print/PDF output.
+- **Live demo:** https://maplineops-progress-billing.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript with integer-cent math on Cloudflare Pages. No backend.
+
+### [PDF Bank Statement to CSV & QuickBooks QBO Converter](https://github.com/bkeiffer/pdf-statement-converter)
+Converts digital PDF bank statements into QuickBooks Web Connect (.qbo), QuickBooks CSV, or Xero CSV with cent-exact balance reconciliation, parsed entirely in the browser with zero uploads.
+- **Live demo:** https://maplineops-statement-converter.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript with locally bundled Mozilla PDF.js on Cloudflare Pages.
+
 ---
 
 - **X:** [@ChiefKeiffe](https://x.com/ChiefKeiffe)
