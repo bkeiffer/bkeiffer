@@ -2,6 +2,8 @@
 
 I build practical AI agent workflows, small web tools, and plain-English seller playbooks.
 
+**Mapline Ops:** [browse all 11 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
+
 ## Projects
 
 ### [Frozen Payouts Help](https://github.com/bkeiffer/frozen-payouts-help)
@@ -40,7 +42,7 @@ Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledge
 
 ## Mapline Ops open-source browser tools
 
-Nine free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
+Eleven free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
@@ -85,6 +87,16 @@ Free, browser-only reconciler for short-term rental hosts with bookings across A
 ### [Funeral Home General Price List (GPL) & Case Builder](https://github.com/bkeiffer/funeral-gpl-builder)
 Free, browser-local builder for an independent funeral home's General Price List across the 16 standard itemized categories, with editable disclosure placeholders, casket and outer burial container lists, an itemized family case estimate with auto-totals, and print-ready GPL and case statement layouts. A formatting and calculation utility, not legal advice.
 - **Live tool:** https://maplineops-gpl-builder.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; data stays in local storage.
+
+### [Amazon FBA Reimbursement CSV Auditor](https://github.com/bkeiffer/fba-reimbursement-auditor)
+Free, browser-only auditor for Amazon Seller Central Inventory Ledger, FBA Customer Returns, Reimbursements, and inbound shipment CSVs: flags warehouse lost and damaged units, customer returns not received, and inbound shortages with no matching reimbursement, with claim-window countdowns, an estimated recoverable value at sourcing cost, drafted Seller Central cases, and an audit CSV export. No SP-API access.
+- **Live tool:** https://maplineops-fba-auditor.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; reports are read on your device.
+
+### [CRE CAM Reconciliation & Tenant Statement Calculator](https://github.com/bkeiffer/cre-cam-calculator)
+Free, browser-local commercial real estate CAM reconciliation calculator: grosses up variable expenses, applies each lease's pro-rata share, base-year stop, and controllable-expense cap, shows every tenant's balance due or credit against estimates paid, and prints tenant CAM reconciliation statements. A calculation aid, not legal or accounting advice.
+- **Live tool:** https://maplineops-cam-calc.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; data stays in local storage.
 
 ---
