@@ -40,7 +40,7 @@ Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledge
 
 ## Mapline Ops open-source browser tools
 
-Seven free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
+Nine free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
@@ -76,6 +76,16 @@ Free, browser-only auditor for UPS, FedEx, USPS, ShipStation, and Pirate Ship in
 Free, browser-only calculator that rolls up SKU packaging weights for EU PPWR and US state packaging EPR reporting prep, totaling kilograms and metric tons by material stream, packaging level, and destination market, and flagging missing weights.
 - **Live tool:** https://maplineops-epr-rollup.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend.
+
+### [STR Multi-Channel Occupancy Tax Split Reconciler](https://github.com/bkeiffer/str-occupancy-tax-reconciler)
+Free, browser-only reconciler for short-term rental hosts with bookings across Airbnb, Vrbo, and direct or PMS channels: merges each channel's CSV exports, applies state, county, and city lodging-tax rates per property, splits platform-remitted vs. host-owed tax by property, channel, and jurisdiction, flags missing tax and payout adjustments, and builds a filing-prep workpaper.
+- **Live tool:** https://maplineops-str-tax.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; booking files are read on your device.
+
+### [Funeral Home General Price List (GPL) & Case Builder](https://github.com/bkeiffer/funeral-gpl-builder)
+Free, browser-local builder for an independent funeral home's General Price List across the 16 standard itemized categories, with editable disclosure placeholders, casket and outer burial container lists, an itemized family case estimate with auto-totals, and print-ready GPL and case statement layouts. A formatting and calculation utility, not legal advice.
+- **Live tool:** https://maplineops-gpl-builder.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; data stays in local storage.
 
 ---
 
