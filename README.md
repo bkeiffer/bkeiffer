@@ -38,25 +38,44 @@ Google review replies and Google Business Profile cleanup site for Phoenix-area 
 Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledger and Yahoo Finance data (no broker, no real orders).
 - **Tech:** Python + GitHub Actions.
 
-### [GBP Suspension Triage Tool](https://github.com/bkeiffer/gbp-suspension-triage)
-Free, browser-based pre-appeal diagnostic for businesses with a suspended Google Business Profile: a 4-step check of business model, common risk triggers, and evidence readiness that produces a printable pre-appeal action plan.
-- **Live demo:** https://maplineops-gbp-triage.pages.dev
-- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend, no Google login.
+## Mapline Ops open-source browser tools
 
-### [Progress Billing & Retainage Calculator](https://github.com/bkeiffer/progress-billing-calculator)
-Browser-local AIA-style progress billing and retainage calculator for subcontractors and general contractors, with a Schedule of Values, change order log, automated cross-checks, CSV/JSON export, and print/PDF output.
-- **Live demo:** https://maplineops-progress-billing.pages.dev
-- **Tech:** Static HTML, CSS, and vanilla JavaScript with integer-cent math on Cloudflare Pages. No backend.
-
-### [PDF Bank Statement to CSV & QuickBooks QBO Converter](https://github.com/bkeiffer/pdf-statement-converter)
-Converts digital PDF bank statements into QuickBooks Web Connect (.qbo), QuickBooks CSV, or Xero CSV with cent-exact balance reconciliation, parsed entirely in the browser with zero uploads.
-- **Live demo:** https://maplineops-statement-converter.pages.dev
-- **Tech:** Static HTML, CSS, and vanilla JavaScript with locally bundled Mozilla PDF.js on Cloudflare Pages.
+Seven free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
-- **Live demo:** https://maplineops-gridfinity.pages.dev
+- **Live tool:** https://maplineops-gridfinity.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript with a pure-JS Canvas 3D renderer and binary STL encoder on Cloudflare Pages. No backend.
+
+### [GBP Suspension Triage Tool](https://github.com/bkeiffer/gbp-suspension-triage)
+Free, browser-based pre-appeal diagnostic for businesses with a suspended Google Business Profile: a 4-step check of business model, common risk triggers, and evidence readiness that produces a printable pre-appeal action plan.
+- **Live tool:** https://maplineops-gbp-triage.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend, no Google login.
+
+### [PDF Bank Statement to CSV & QuickBooks QBO Converter](https://github.com/bkeiffer/pdf-statement-converter)
+Converts digital PDF bank statements into QuickBooks Web Connect (.qbo), QuickBooks CSV, or Xero CSV with cent-exact balance reconciliation, parsed entirely in the browser with zero uploads.
+- **Live tool:** https://maplineops-statement-converter.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript with locally bundled Mozilla PDF.js on Cloudflare Pages.
+
+### [Progress Billing & Retainage Calculator](https://github.com/bkeiffer/progress-billing-calculator)
+Browser-local AIA-style progress billing and retainage calculator for subcontractors and general contractors, with a Schedule of Values, change order log, automated cross-checks, CSV/JSON export, and print/PDF output.
+- **Live tool:** https://maplineops-progress-billing.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript with integer-cent math on Cloudflare Pages. No backend.
+
+### [Resale & Tax-Exemption Certificate Tracker](https://github.com/bkeiffer/resale-certificate-tracker)
+Free, browser-local register for resale and sales-tax exemption certificates: status stamps for valid, expiring, expired, and missing certificates, CSV import, audit-ready CSV/JSON export, a simplified state renewal reference, and renewal-request email drafts.
+- **Live tool:** https://maplineops-resale-tracker.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; data stays in local storage.
+
+### [Parcel Shipping Adjustment & DIM-Weight CSV Auditor](https://github.com/bkeiffer/parcel-dim-auditor)
+Free, browser-only auditor for UPS, FedEx, USPS, ShipStation, and Pirate Ship invoice CSVs: recomputes dimensional weight, flags surcharge spikes and duplicate tracking charges, counts down dispute windows, and builds a per-tracking dispute list.
+- **Live tool:** https://maplineops-parcel-auditor.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; CSVs are parsed on your device.
+
+### [Packaging EPR & PPWR SKU-Weight Rollup Calculator](https://github.com/bkeiffer/packaging-epr-rollup)
+Free, browser-only calculator that rolls up SKU packaging weights for EU PPWR and US state packaging EPR reporting prep, totaling kilograms and metric tons by material stream, packaging level, and destination market, and flagging missing weights.
+- **Live tool:** https://maplineops-epr-rollup.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend.
 
 ---
 
