@@ -2,7 +2,7 @@
 
 I build practical AI agent workflows, small web tools, and plain-English seller playbooks.
 
-**Mapline Ops:** [browse all 11 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
+**Mapline Ops:** [browse all 12 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
 
 ## Projects
 
@@ -42,7 +42,7 @@ Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledge
 
 ## Mapline Ops open-source browser tools
 
-Eleven free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
+Twelve free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
@@ -98,6 +98,11 @@ Free, browser-only auditor for Amazon Seller Central Inventory Ledger, FBA Custo
 Free, browser-local commercial real estate CAM reconciliation calculator: grosses up variable expenses, applies each lease's pro-rata share, base-year stop, and controllable-expense cap, shows every tenant's balance due or credit against estimates paid, and prints tenant CAM reconciliation statements. A calculation aid, not legal or accounting advice.
 - **Live tool:** https://maplineops-cam-calc.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; data stays in local storage.
+
+### [Sales Tax Economic Nexus CSV Analyzer](https://github.com/bkeiffer/economic-nexus-analyzer)
+Free, browser-local sales tax economic nexus analyzer for multi-channel sellers and e-commerce bookkeepers: combines Shopify, Amazon, Stripe, and WooCommerce order CSVs, totals sales and orders by ship-to state over a calendar-year or trailing-12-month lookback, optionally excludes marketplace-facilitator orders, and shows threshold progress for all 50 states and DC on a tile map and table. A screening aid, not tax or legal advice.
+- **Live tool:** https://maplineops-nexus-analyzer.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; order files are read on your device.
 
 ---
 
