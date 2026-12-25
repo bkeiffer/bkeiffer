@@ -2,7 +2,7 @@
 
 I build practical AI agent workflows, small web tools, and plain-English seller playbooks.
 
-**Mapline Ops:** [browse all 12 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
+**Mapline Ops:** [browse all 14 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
 
 ## Projects
 
@@ -42,7 +42,7 @@ Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledge
 
 ## Mapline Ops open-source browser tools
 
-Twelve free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
+Fourteen free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
@@ -103,6 +103,16 @@ Free, browser-local commercial real estate CAM reconciliation calculator: grosse
 Free, browser-local sales tax economic nexus analyzer for multi-channel sellers and e-commerce bookkeepers: combines Shopify, Amazon, Stripe, and WooCommerce order CSVs, totals sales and orders by ship-to state over a calendar-year or trailing-12-month lookback, optionally excludes marketplace-facilitator orders, and shows threshold progress for all 50 states and DC on a tile map and table. A screening aid, not tax or legal advice.
 - **Live tool:** https://maplineops-nexus-analyzer.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; order files are read on your device.
+
+### [IFTA Quarterly Fuel Tax & Mileage Audit Checker](https://github.com/bkeiffer/ifta-fuel-tax-checker)
+Free, browser-local IFTA quarterly fuel tax and mileage audit checker for owner-operators, small fleets, and filing preparers: loads ELD or GPS mileage-by-jurisdiction and fuel-card receipt CSVs, calculates fleet MPG, and shows taxable gallons, tax-paid gallons, and the estimated net tax or credit for every state and province, plus audit-risk flags for MPG outliers, miles with no fuel, duplicate receipts, and odometer gaps. A filing-prep worksheet, not tax or legal advice.
+- **Live tool:** https://maplineops-ifta-checker.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; fleet files are read on your device.
+
+### [Subcontractor COI & Insurance Compliance Tracker](https://github.com/bkeiffer/subcontractor-coi-tracker)
+Free, browser-local compliance board for general contractors and project coordinators: keeps every subcontractor's certificate of insurance on one register, checks GL, workers' comp, auto, and umbrella limits, expirations, and Additional Insured and Waiver of Subrogation endorsements, flags who is cleared, expiring, expired, short on coverage, or recommended for a payment hold, and drafts renewal or hold emails. An organization aid, not legal or insurance advice.
+- **Live tool:** https://maplineops-coi-tracker.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; the register stays in local storage.
 
 ---
 
