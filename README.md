@@ -2,7 +2,7 @@
 
 I build practical AI agent workflows, small web tools, and plain-English seller playbooks.
 
-**Mapline Ops:** [browse all 14 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
+**Mapline Ops:** [browse all 17 free browser tools on the Mapline Ops hub](https://maplineops.pages.dev/).
 
 ## Projects
 
@@ -42,7 +42,7 @@ Automated paper-only SPY 0DTE engine runner on GitHub Actions with a local ledge
 
 ## Mapline Ops open-source browser tools
 
-Fourteen free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
+Seventeen free tools that run entirely in the browser: no sign-up, no backend, and files stay on your device. All are MIT-licensed.
 
 ### [Gridfinity 42mm Configurator & Instant STL Generator](https://github.com/bkeiffer/gridfinity-configurator)
 Browser-local configurator for Gridfinity 42mm storage bins and open-frame drawer baseplates, with an interactive 3D preview, Drawer Fit Calculator, and watertight binary STL export.
@@ -113,6 +113,21 @@ Free, browser-local IFTA quarterly fuel tax and mileage audit checker for owner-
 Free, browser-local compliance board for general contractors and project coordinators: keeps every subcontractor's certificate of insurance on one register, checks GL, workers' comp, auto, and umbrella limits, expirations, and Additional Insured and Waiver of Subrogation endorsements, flags who is cleared, expiring, expired, short on coverage, or recommended for a payment hold, and drafts renewal or hold emails. An organization aid, not legal or insurance advice.
 - **Live tool:** https://maplineops-coi-tracker.pages.dev
 - **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; the register stays in local storage.
+
+### [IEEPA & CAPE Tariff Refund CSV Auditor](https://github.com/bkeiffer/ieepa-tariff-refund-auditor)
+Free, browser-local IEEPA and CAPE tariff refund CSV auditor for U.S. importers of record, finance teams, and customs brokers: loads CBP ACE ES-003 (Entry Summary Line Tariff Details) exports, separates IEEPA duty lines (HTS 9903.01 and 9903.02) from Section 122 and Section 301 lines, places each entry on the liquidation timeline against the CAPE and protest windows, flags entry-number, importer-number, entry-type, and Chapter 99 value issues, and reconciles refunds across multiple customs brokers in one ledger. An informational utility, not legal or licensed customs broker advice.
+- **Live tool:** https://maplineops-tariff-auditor.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; ES-003 files are read on your device.
+
+### [UNFI & KeHE CPG Deduction Auditor](https://github.com/bkeiffer/unfi-kehe-deduction-auditor)
+Free, browser-local deduction code decoder, remittance CSV auditor, and dispute-deadline tracker for emerging CPG brands, ops managers, and CPG bookkeepers selling through UNFI and KeHE: loads a remittance CSV and promo deal sheet, decodes deduction categories, flags promo bill-backs dated after a deal ended, rates above contract, duplicate lines, and KeHE processing-fee issues, and counts down the days left to dispute. An audit aid, not legal or accounting advice.
+- **Live tool:** https://maplineops-cpg-deductions.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; remittance files are read on your device.
+
+### [12-State Construction Lien Waiver & Draw Auditor](https://github.com/bkeiffer/construction-lien-waiver-tracker)
+Free, browser-local desk for general contractors and construction bookkeepers: drafts a lien waiver workpaper for the 12 statutory-form states (plus a standard informational draft for other states), audits a QuickBooks or Excel draw CSV against signed waivers, and estimates preliminary notice reference dates. A drafting and organization aid, not legal advice.
+- **Live tool:** https://maplineops-lien-waivers.pages.dev
+- **Tech:** Static HTML, CSS, and vanilla JavaScript on Cloudflare Pages. No backend; draw and waiver files are read on your device.
 
 ---
 
